@@ -1,0 +1,118 @@
+/* ==========================================================================
+   RISSET STUDIO — Sistema de Temas y Variables de Marca
+   Modo oscuro predeterminado + adaptación íntegra a modo claro.
+   ========================================================================== */
+
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* Superficies y fondos */
+  --bg-primary: #07080a;
+  --bg-secondary: #0e1015;
+  --bg-surface: #13161d;
+  --bg-surface-elevated: #1a1e27;
+  --bg-header: rgba(7, 8, 10, 0.88);
+  --bg-mockup: #0a0c10;
+
+  /* Tipografía y contraste */
+  --text-primary: #f4f6f9;
+  --text-secondary: #a7b0be;
+  --text-muted: #7f8897;
+  --text-inverse: #07080a;
+
+  /* Acento azul oscuro estratégico */
+  --accent-primary: #1b3b6f;
+  --accent-primary-hover: #244b8c;
+  --accent-ink: #ffffff;
+  --accent-text: #8eb2e8;
+  --accent-subtle: rgba(27, 59, 111, 0.18);
+  --accent-border: rgba(142, 178, 232, 0.28);
+
+  /* Bordes y líneas divisorias */
+  --border-subtle: rgba(244, 246, 249, 0.09);
+  --border-strong: rgba(244, 246, 249, 0.18);
+  --divider-grid: rgba(244, 246, 249, 0.05);
+
+  /* Estados semánticos con texto explícito */
+  --state-success-bg: rgba(22, 101, 52, 0.22);
+  --state-success-border: rgba(74, 222, 128, 0.32);
+  --state-success-text: #bbf7d0;
+  --state-error-bg: rgba(153, 27, 27, 0.24);
+  --state-error-border: rgba(248, 113, 113, 0.38);
+  --state-error-text: #fecaca;
+  --state-info-bg: rgba(27, 59, 111, 0.24);
+  --state-info-border: rgba(142, 178, 232, 0.36);
+  --state-info-text: #dbeafe;
+
+  /* Sombras discretas */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.45);
+  --shadow-md: 0 14px 36px rgba(0, 0, 0, 0.42);
+  --focus-ring: 0 0 0 2px var(--bg-primary), 0 0 0 4px #8eb2e8;
+
+  /* Tipografías (regla 2+1) */
+  --font-display: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-body: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Escala de radios y transiciones */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 160ms;
+  --duration-base: 260ms;
+
+  /* Contenedores y espaciado */
+  --container-max: 1200px;
+  --container-narrow: 840px;
+  --header-height: 72px;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+
+  /* Superficies y fondos */
+  --bg-primary: #f6f7f9;
+  --bg-secondary: #eceff3;
+  --bg-surface: #ffffff;
+  --bg-surface-elevated: #f1f3f6;
+  --bg-header: rgba(246, 247, 249, 0.9);
+  --bg-mockup: #eef1f5;
+
+  /* Tipografía y contraste */
+  --text-primary: #0b0d12;
+  --text-secondary: #3f4756;
+  --text-muted: #596273;
+  --text-inverse: #ffffff;
+
+  /* Acento azul oscuro estratégico */
+  --accent-primary: #132a4e;
+  --accent-primary-hover: #1b3b6f;
+  --accent-ink: #ffffff;
+  --accent-text: #132a4e;
+  --accent-subtle: rgba(19, 42, 78, 0.08);
+  --accent-border: rgba(19, 42, 78, 0.24);
+
+  /* Bordes y líneas divisorias */
+  --border-subtle: rgba(11, 13, 18, 0.09);
+  --border-strong: rgba(11, 13, 18, 0.18);
+  --divider-grid: rgba(11, 13, 18, 0.045);
+
+  /* Estados semánticos con texto explícito */
+  --state-success-bg: #eef8f1;
+  --state-success-border: #86c99b;
+  --state-success-text: #14532d;
+  --state-error-bg: #fef2f2;
+  --state-error-border: #e59999;
+  --state-error-text: #7f1d1d;
+  --state-info-bg: #eef3fa;
+  --state-info-border: #9cb4d8;
+  --state-info-text: #132a4e;
+
+  /* Sombras discretas */
+  --shadow-sm: 0 1px 2px rgba(11, 13, 18, 0.05);
+  --shadow-md: 0 14px 36px rgba(11, 13, 18, 0.09);
+  --focus-ring: 0 0 0 2px var(--bg-primary), 0 0 0 4px #132a4e;
+
+}

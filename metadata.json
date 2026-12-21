@@ -1,0 +1,6 @@
+{
+  "name": "RISSET STUDIO",
+  "description": "Sitio web oficial de RISSET STUDIO — Soluciones digitales inteligentes. Agencia independiente de desarrollo web y sistemas personalizados en Santa Cruz de la Sierra, Bolivia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
